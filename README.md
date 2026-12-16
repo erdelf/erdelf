@@ -18,11 +18,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [0.0.0.44](https://github.com/erdelf/ffxiv_FCTracker/releases/tag/0.0.0.44) in [erdelf/ffxiv_FCTracker](https://github.com/erdelf/ffxiv_FCTracker)
-2. 🗣 Commented on [#664](https://github.com/erdelf/AutoDuty/pull/664#issuecomment-7648805957) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-3. 🗣 Commented on [#127](https://github.com/erdelf/AlienRaces/pull/127#issuecomment-7457450901) in [erdelf/AlienRaces](https://github.com/erdelf/AlienRaces)
-4. ❌ Closed PR [#127](https://github.com/erdelf/AlienRaces/pull/127) in [erdelf/AlienRaces](https://github.com/erdelf/AlienRaces)
-5. 🚀 Published release [0.0.0.403](https://github.com/erdelf/AutoDuty/releases/tag/0.0.0.403) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+1. 🎉 Merged PR [#665](https://github.com/erdelf/AutoDuty/pull/665) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+2. 💪 Opened PR [#665](https://github.com/erdelf/AutoDuty/pull/665) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+3. 🚀 Published release [0.0.0.44](https://github.com/erdelf/ffxiv_FCTracker/releases/tag/0.0.0.44) in [erdelf/ffxiv_FCTracker](https://github.com/erdelf/ffxiv_FCTracker)
+4. 🗣 Commented on [#664](https://github.com/erdelf/AutoDuty/pull/664#issuecomment-7648805957) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+5. 🗣 Commented on [#127](https://github.com/erdelf/AlienRaces/pull/127#issuecomment-7457450901) in [erdelf/AlienRaces](https://github.com/erdelf/AlienRaces)
 <!--END_SECTION:activity-->
 
 <!--
