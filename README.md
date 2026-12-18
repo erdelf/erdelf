@@ -18,11 +18,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [0.0.0.45](https://github.com/erdelf/ffxiv_FCTracker/releases/tag/0.0.0.45) in [erdelf/ffxiv_FCTracker](https://github.com/erdelf/ffxiv_FCTracker)
-2. 🚀 Published release [0.0.0.404](https://github.com/erdelf/AutoDuty/releases/tag/0.0.0.404) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-3. 🎉 Merged PR [#668](https://github.com/erdelf/AutoDuty/pull/668) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-4. 💪 Opened PR [#668](https://github.com/erdelf/AutoDuty/pull/668) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-5. 🎉 Merged PR [#666](https://github.com/erdelf/AutoDuty/pull/666) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+1. 🗣 Commented on [#669](https://github.com/erdelf/AutoDuty/issues/669#issuecomment-7826464267) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+2. 🔒 Closed issue [#669](https://github.com/erdelf/AutoDuty/issues/669) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+3. 🚀 Published release [0.0.0.405](https://github.com/erdelf/AutoDuty/releases/tag/0.0.0.405) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+4. 🎉 Merged PR [#670](https://github.com/erdelf/AutoDuty/pull/670) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+5. 💪 Opened PR [#670](https://github.com/erdelf/AutoDuty/pull/670) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
 <!--END_SECTION:activity-->
 
 <!--
