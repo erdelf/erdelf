@@ -18,11 +18,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#676](https://github.com/erdelf/AutoDuty/issues/676#issuecomment-7908668180) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-2. 🔒 Closed issue [#676](https://github.com/erdelf/AutoDuty/issues/676) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-3. 🚀 Published release [0.0.0.408](https://github.com/erdelf/AutoDuty/releases/tag/0.0.0.408) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-4. 🎉 Merged PR [#675](https://github.com/erdelf/AutoDuty/pull/675) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
-5. 💪 Opened PR [#675](https://github.com/erdelf/AutoDuty/pull/675) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+1. 🎉 Merged PR [#678](https://github.com/erdelf/AutoDuty/pull/678) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+2. 💪 Opened PR [#678](https://github.com/erdelf/AutoDuty/pull/678) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+3. 🎉 Merged PR [#677](https://github.com/erdelf/AutoDuty/pull/677) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+4. 💪 Opened PR [#677](https://github.com/erdelf/AutoDuty/pull/677) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
+5. 🗣 Commented on [#676](https://github.com/erdelf/AutoDuty/issues/676#issuecomment-7908668180) in [erdelf/AutoDuty](https://github.com/erdelf/AutoDuty)
 <!--END_SECTION:activity-->
 
 <!--
